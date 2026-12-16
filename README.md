@@ -1,20 +1,19 @@
-# Data analyst | AI evaluation and business intelligence
+# Data analyst | Product, AI & operations
 
-I use SQL and Python to investigate product and operational questions, then build dashboards in Tableau and Power BI to help teams decide what to do next. My experience includes testing chatbot features, analyzing hotel market sales across 150+ products and querying a university phone system with more than 800,000 records.
+I use SQL and Python to investigate how people use products and where operations can improve. I’ve evaluated chatbot features, analyzed hotel market sales across 150+ products, and queried a university phone system with over 800,000 records. I build dashboards in Tableau and Power BI to help teams act on the results.
 
-[Explore seven Tableau projects](https://public.tableau.com/app/profile/andre.khoury/vizzes) · [Browse the SQL and Python behind them](https://github.com/andreokhoury/analytics-portfolio)
+**[Explore seven Tableau case studies](https://public.tableau.com/app/profile/andre.khoury/vizzes)** · [View the SQL and Python behind them](https://github.com/andreokhoury/analytics-portfolio)
 
-## Try the interactive dashboards
+## Five interactive projects
 
-Both demos run in your browser with synthetic data. No download or sign-in is required.
+Open a dashboard to explore the results in your browser, or follow the code link to see the methods, tests and limitations.
 
-| Business question | What to explore |
-| --- | --- |
-| **[Should we release the new prompt?](https://andreokhoury.github.io/ai-evaluation-platform/demo/)** | Across 600 paired tests, the pass rate rose 4 percentage points overall but fell 6 points for policy lookup. Select **Policy lookup** to inspect the 15 regressions behind the release hold. [Python evaluation and tests](https://github.com/andreokhoury/ai-evaluation-platform) |
-| **[Which products drive hotel market profit?](https://andreokhoury.github.io/business-intelligence-pipeline/output/)** | Select **Local gifts** and switch to **Gross profit** to find the peak month and top products. The pipeline reconciles CSV and Excel exports, separating 11 duplicate or invalid rows from 86,126 accepted sales lines. [Python pipeline and SQL views](https://github.com/andreokhoury/business-intelligence-pipeline) |
+| Dashboard | What to investigate | Code |
+| --- | --- | --- |
+| [AI prompt evaluation](https://andreokhoury.github.io/ai-evaluation-platform/demo/) | **Should the team ship?** Across 600 simulated cases, pass rates rose 4 percentage points overall but fell 6 points for policy lookup. Filter to that intent to inspect 15 regressions. | [Python](https://github.com/andreokhoury/ai-evaluation-platform) |
+| [Product A/B test](https://andreokhoury.github.io/product-experiment/) | **Did delaying a game feature improve retention?** Among 90,189 players, day-seven retention was 0.82 percentage points lower in the later-gate group. Check the group sizes before drawing a causal conclusion. | [SQL & Python](https://github.com/andreokhoury/product-experiment) |
+| [Automated BI pipeline](https://andreokhoury.github.io/business-intelligence-pipeline/output/) | **Can a manager trust the sales totals?** Trace 86,137 simulated sales rows through the import audit, then switch to gross profit to compare products. | [Python & SQLite](https://github.com/andreokhoury/business-intelligence-pipeline) |
+| [Hospital readmissions](https://andreokhoury.github.io/readmission-analytics/) | **What does a limited review miss?** At 20% capacity, logistic regression flagged 448 of 1,159 recorded returns. Compare the random forest and inspect recall by age. Historical research only. | [scikit-learn](https://github.com/andreokhoury/readmission-analytics) |
+| [NYC taxi warehouse](https://andreokhoury.github.io/cloud-warehouse/) | **When do pickups peak?** In January 2024, the busiest hour shifted from 6 pm on weekdays to 4 pm on weekends. Select Queens to see where that pattern changes. | [DuckDB & GitHub Actions](https://github.com/andreokhoury/cloud-warehouse) |
 
-## How I work
-
-- **Product analytics** — Compare acquisition channels, track retention by cohort and investigate where users drop off.
-- **Data quality** — Check identifiers, reconcile totals and document exceptions before reporting results.
-- **Decision support** — Pair an executive summary with the underlying cases or transactions so teams can investigate a result.
+These independent projects were developed with AI assistance. The A/B test, hospital study and taxi warehouse use public data cited in their repositories. The prompt and sales demos use synthetic records.
