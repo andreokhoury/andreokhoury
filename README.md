@@ -2,7 +2,9 @@
 
 I help product and operations teams decide what to release, restock or investigate. In hospitality, I built Tableau dashboards covering over 90% of annual hotel market revenue across a catalog of 150+ products. In university IT, I used SQL to analyze a phone system database with over 800,000 records.
 
-**[Explore seven Tableau case studies](https://public.tableau.com/app/profile/andre.khoury/vizzes)** · [View the SQL and Python behind them](https://github.com/andreokhoury/analytics-portfolio) · [Data dictionaries](#tableau-data-sources)
+**[Portfolio website](https://andreokhoury.github.io/andreokhoury/) · [Printable résumé](https://andreokhoury.github.io/andreokhoury/#resume)**
+
+[Explore seven Tableau case studies](https://public.tableau.com/app/profile/andre.khoury/vizzes) · [View the SQL and Python behind them](https://github.com/andreokhoury/analytics-portfolio) · [Data dictionaries](#tableau-data-sources)
 
 ## Technical skills
 
