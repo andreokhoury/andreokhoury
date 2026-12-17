@@ -1,8 +1,14 @@
-# Data analyst | Product, AI & operations
+# Andre Khoury | Data analyst
 
-I use SQL and Python to investigate how people use products and where operations can improve. I’ve evaluated chatbot features, analyzed hotel market sales across 150+ products, and queried a university phone system with over 800,000 records. I build dashboards in Tableau and Power BI to help teams act on the results.
+I help product and operations teams decide what to release, restock or investigate. In hospitality, I built Tableau dashboards covering over 90% of annual hotel market revenue across a catalog of 150+ products. In university IT, I used SQL to analyze a phone system database with over 800,000 records.
 
 **[Explore seven Tableau case studies](https://public.tableau.com/app/profile/andre.khoury/vizzes)** · [View the SQL and Python behind them](https://github.com/andreokhoury/analytics-portfolio) · [Data dictionaries](#tableau-data-sources)
+
+## Technical skills
+
+- **SQL and Python** · Data validation, window functions, cohort analysis and automated reporting with SQLite and DuckDB
+- **Tableau, Power BI and Excel** · Sales, inventory and operational dashboards
+- **Product analytics** · A/B testing, retention analysis and paired chatbot evaluations
 
 ## Five interactive projects
 
@@ -15,6 +21,14 @@ Open a dashboard to explore the results in your browser, or follow the code link
 | [Automated BI pipeline](https://andreokhoury.github.io/business-intelligence-pipeline/output/) | **Can a manager trust the sales totals?** Trace 86,137 simulated sales rows through the import audit, then switch to gross profit to compare products. | [Python & SQLite](https://github.com/andreokhoury/business-intelligence-pipeline) |
 | [Hospital readmissions](https://andreokhoury.github.io/readmission-analytics/) | **What does a limited review miss?** At 20% capacity, logistic regression flagged 448 of 1,159 recorded returns. Compare the random forest and inspect recall by age. Historical research only. | [scikit-learn](https://github.com/andreokhoury/readmission-analytics) |
 | [NYC taxi warehouse](https://andreokhoury.github.io/cloud-warehouse/) | **When do pickups peak?** In January 2024, the busiest hour shifted from 6 pm on weekdays to 4 pm on weekends. Select Queens to see where that pattern changes. | [DuckDB & GitHub Actions](https://github.com/andreokhoury/cloud-warehouse) |
+
+## Release decision | AI prompt evaluation
+
+**Recommendation — hold the rollout.** The new prompt passed 322 of 600 simulated cases versus 298 for the baseline. That net gain of 24 hides 27 cases that went from passing to failing. Policy lookup accounts for 15 of those regressions.
+
+I’d review the 15 policy failures first, revise the instructions and rerun all 600 pairs. Before release, I’d check that the fixes preserve the 51 improvements and measure the additional response time and cost.
+
+[Explore the results](https://andreokhoury.github.io/ai-evaluation-platform/demo/) · [Inspect the SQL](https://github.com/andreokhoury/analytics-portfolio/blob/main/01_prompt.sql) · [Review the scoring rules](https://github.com/andreokhoury/analytics-portfolio/blob/main/tableau-sources/Prompt.md)
 
 ## Tableau data sources
 
